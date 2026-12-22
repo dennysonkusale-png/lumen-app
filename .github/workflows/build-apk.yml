@@ -12,6 +12,9 @@ on:
 jobs:
   apk:
     runs-on: ubuntu-latest
+    # The workflow only builds and uploads an artifact, so the token stays read-only.
+    permissions:
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v4
